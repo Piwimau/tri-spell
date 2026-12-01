@@ -13,8 +13,8 @@ after the Soviet mathematician Vladimir Levenshtein, who originally defined it
 in 1965, this metric computes the similarity of two characters sequences (or
 _strings_ in the terminology of modern programming languages):
 
-* A source string that can be thought of as a word the user typed.
-* A target string that represents a word the user may have intended to type (but
+- A source string that can be thought of as a word the user typed.
+- A target string that represents a word the user may have intended to type (but
   misspelled).
 
 The metric itself, sometimes simply called _edit distance_, is defined as the
@@ -24,7 +24,7 @@ It can be implemented using a variety of different algorithms, three of which
 are provided by TriSpell for the user to choose from:
 
 | Algorithm                  | Efficiency | Description                                                                                                                                                                                                                                                                                                                                   |
-|----------------------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| -------------------------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Recursive                  | Low        | A naive, recursive implementation that more or less directly corresponds to the original mathematical definition by Vladimir Levenshtein. It shows a very poor efficiency (especially on larger inputs), since a lot of the prefixes of the source and target strings are unnecessarily compared more than once (unless memoization is used). |
 | Iterative Full Matrix      | Medium     | This slightly more advanced implementation employs techniques of dynamic programming. It uses a two-dimensional matrix to cache the edit distances between all prefixes of the source and target strings, thus avoiding unnecessary calculations.                                                                                             |
 | Iterative Optimized Matrix | High       | An even more advanced implementation that makes use of an important optimization: For calculating the edit distance at a certain position, only the previous and current row of edit distances are ever needed. This usually reduces the memory footprint and runtime even further in comparison to the full matrix algorithm.                |

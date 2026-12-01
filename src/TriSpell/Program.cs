@@ -157,8 +157,7 @@ internal static class Program {
                 Console.WriteColored("(", ForegroundColor);
                 if (i == selectedIdx) {
                     Console.WriteColored("*", AccentColor);
-                }
-                else {
+                } else {
                     Console.WriteColored(" ", ForegroundColor);
                 }
                 Console.WriteColored(") ", ForegroundColor);
@@ -234,8 +233,7 @@ internal static class Program {
                 "' is spelled correctly.",
                 ForegroundColor
             );
-        }
-        else {
+        } else {
             int maxDist = accuracy.MaxEditDistance(source.Length);
             IReadOnlyCollection<(string Target, int Dist)> matches = [
                 .. words
@@ -261,8 +259,7 @@ internal static class Program {
                         ForegroundColor
                     );
                 }
-            }
-            else {
+            } else {
                 Console.WriteLineColored(
                     "' might be misspelled, the following possible matches "
                         + "were found.",
@@ -289,13 +286,11 @@ internal static class Program {
                     ConsoleColor foregroundColor;
                     if (dist <= Accuracy.High.MaxEditDistance(source.Length)) {
                         foregroundColor = ConsoleColor.Green;
-                    }
-                    else if (
+                    } else if (
                         dist <= Accuracy.Medium.MaxEditDistance(source.Length)
                     ) {
                         foregroundColor = ConsoleColor.Yellow;
-                    }
-                    else {
+                    } else {
                         foregroundColor = ConsoleColor.Red;
                     }
                     Console.WriteLineColored($"{dist}", foregroundColor);
