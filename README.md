@@ -41,11 +41,11 @@ possible matches are found.
 ## Usage
 
 TriSpell was originally developed using `.NET 8` and `C# 12`. I recently
-upgraded it to `.NET 10` and `C# 14` and plan to continue doing so in the future
+upgraded it to `.NET 11` and `C# 15` and plan to continue doing so in the future
 to take advantage of new language features and performance improvements. For
 now, simply follow these steps to try out TriSpell:
 
-1. Make sure you have `.NET 10` or a later version installed on your machine.
+1. Make sure you have `.NET 11` or a later version installed on your machine.
 
 2. Clone the repository (or download the source code) to a directory of your
    choice.
